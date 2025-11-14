@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.2",
+    "@types/node": "^24.9.2",
+    "typescript": "^5.9.3"
+  }
+}

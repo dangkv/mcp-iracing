@@ -1,0 +1,3 @@
+mcp[cli]
+iracing-garage
+python-dotenv
